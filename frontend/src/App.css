@@ -1,0 +1,167 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+}
+
+#root {
+    min-height: 100vh;
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.card {
+    width: 100%;
+    max-width: 650px;
+    background: white;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.title {
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 36px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.form {
+    display: flex;
+    gap: 10px;
+}
+
+.url-input {
+    flex: 1;
+    padding: 14px 16px;
+    border: 1px solid #d5d9e0;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+}
+
+.url-input:focus {
+    border-color: #4f46e5;
+}
+
+.shorten-btn {
+    padding: 14px 22px;
+    border: none;
+    border-radius: 8px;
+    background: #4f46e5;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.shorten-btn:hover {
+    background: #4338ca;
+}
+
+.shorten-btn:disabled {
+    background: #999;
+    cursor: not-allowed;
+}
+
+.error {
+    margin-top: 15px;
+    color: #dc2626;
+}
+
+.result {
+    margin-top: 30px;
+    padding: 20px;
+    background: #f0fdf4;
+    border: 1px solid #bbf7d0;
+    border-radius: 10px;
+}
+
+.result-title {
+    margin-top: 0;
+    color: #166534;
+}
+
+.short-url {
+    color: #2563eb;
+    word-break: break-all;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.short-url:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+
+    .card {
+        padding: 25px;
+    }
+
+    .title {
+        font-size: 28px;
+    }
+
+    .form {
+        flex-direction: column;
+    }
+
+    .shorten-btn {
+        width: 100%;
+    }
+}
+
+.short-url-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.copy-btn {
+    padding: 10px 16px;
+    margin-left: 30px;
+    border: none;
+    border-radius: 7px;
+    background: #2920ca;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.copy-btn:hover {
+    background: #374151;
+}
+
+@media (max-width: 600px) {
+
+    .short-url-container {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .copy-btn {
+        width: 100%;
+    }
+}
+
+.copy-btn.copied {
+    background: #16a34a;
+}
